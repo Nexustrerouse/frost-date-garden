@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=GARDEN+PLANTING+CALENDAR%3BPLAN+AROUND+LOCAL+FROST+DATES" width="100%" alt="Garden planting calendar based on local frost dates" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/frost-date-garden"><img src="https://img.shields.io/badge/DOWNLOAD-FROST%20DATE%20GARDEN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Frost Date Garden" /></a>
+  <a href="https://gitapp.lol/app/frost-date-garden"><img src="https://img.shields.io/badge/DOWNLOAD-FROST%20DATE%20GARDEN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Frost Date Garden" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
@@ -22,7 +22,7 @@ Use local frost dates as a reference when planning the garden season. Frost date
 
 ## Package
 
-Visit the [Frost Date Garden download page](https://gitapp.shop/app/frost-date-garden) for the package.
+Visit the [Frost Date Garden download page](https://gitapp.lol/app/frost-date-garden) for the package.
 
 ### Archive password
 
@@ -31,7 +31,7 @@ Visit the [Frost Date Garden download page](https://gitapp.shop/app/frost-date-g
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/frost-date-garden"><img src="https://img.shields.io/badge/DOWNLOAD-FROST%20DATE%20GARDEN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Frost Date Garden" /></a>
+  <a href="https://gitapp.lol/app/frost-date-garden"><img src="https://img.shields.io/badge/DOWNLOAD-FROST%20DATE%20GARDEN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Frost Date Garden" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
